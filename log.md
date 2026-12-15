@@ -58,3 +58,13 @@ dm-journey/
 - 方差：211.02
 - 理解：标准差越大，数据越分散；标准差越小，数据越集中
 - 文件：notebooks/06_variance_std.ipynb
+
+## 2026-12-15 · W01 D9 分位数与箱线图
+- 学习：Seaborn 中文文档入门概念
+- 数据：Titanic age 列
+- 分位数：Q1=20.125，中位数=28，Q3=38
+- IQR：17.875
+- 异常边界：小于 -6.6875 或大于 64.8125
+- 异常点：11 个，年龄范围 65–80
+- 练习：使用 seaborn.boxplot 绘制箱线图并标红异常点
+- 文件：notebooks/07_quantile_boxplot.ipynb
